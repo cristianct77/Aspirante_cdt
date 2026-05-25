@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+<h:head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Simulador CDT</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</h:head>
+
+<h:body>
+    <h:form>
+        <h2>Simulador CDT</h2>
+
+        <!-- Mensajes globales -->
+        <h:messages globalOnly="true" style="color:red; font-weight:bold;" />
+
+        <table border="1" cellpadding="6" cellspacing="0">
+            <tr>
+                <th colspan="2">Datos del titular</th>
+            </tr>
+            <tr>
+                <td>Nombres:</td>
+                <td>
+                    <h:inputText id="nombres" value="#{cdt.titular.nombres}" required="true"
+                                 requiredMessage="El nombre es obligatorio."
+                                 validatorMessage="Solo se permiten letras y espacios.">
+                        <f:validateRegex pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ ]+$" />
+                    </h:inputText>
+                    <h:message for="nombres" style="color:red" />
+                </td>
+            </tr>
+            <tr>
+                <td>Apellidos:</td>
+                <td>
+                    <h:inputText id="apellidos" value="#{cdt.titular.apellidos}" required="true"
+                                 requiredMessage="El apellido es obligatorio."
+                                 validatorMessage="Solo se permiten letras y espacios.">
+                        <f:validateRegex pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ ]+$" />
+                    </h:inputText>
+                    <h:message for="apellidos" style="color:red" />
+                </td>
+            </tr>
+            <tr>
+                <td>Teléfono:</td>
+                <td>
+                    <h:inputText id="telefono" value="#{cdt.titular.telefono}" required="true"
+                                 requiredMessage="El teléfono es obligatorio."
+                                 validatorMessage="Debe tener exactamente 10 números.">
+                        <f:validateRegex pattern="^[0-9]{10}$" />
+                    </h:inputText>
+                    <h:message for="telefono" style="color:red" />
+                </td>
+            </tr>
+            <tr>
+                <td>Correo:</td>
+                <td>
+                    <h:inputText id="correo" value="#{cdt.titular.correo}" required="true"
+                                 requiredMessage="El correo es obligatorio."
+                                 validatorMessage="Debe contener el símbolo '@' y un dominio válido.">
+                        <f:validateRegex pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$" />
+                    </h:inputText>
+                    <h:message for="correo" style="color:red" />
+                </td>
+            </tr>
+
+            <tr>
+                <th colspan="2">Datos para el simulador</th>
+            </tr>
+            <tr>
+                <td>Inversión:</td>
+                <td>
+                    <h:inputText id="inversion" value="#{cdt.inversion}" required="true"
+                                 requiredMessage="Debe ingresar una inversión."
+                                 validatorMessage="La inversión mínima permitida es de $500.000.">
+                        <f:validateDoubleRange minimum="500000" />
+                        <f:convertNumber maxFractionDigits="2" />
+                    </h:inputText>
+                    <h:message for="inversion" style="color:red" />
+                </td>
+            </tr>
+            <tr>
+                <td>Interés (% E.A.):</td>
+                <td>
+                    <h:inputText id="interes" value="#{cdt.interes}" required="true"
+                                 requiredMessage="Debe ingresar un interés."
+                                 validatorMessage="El interés debe ser mayor que 0.">
+                        <f:validateDoubleRange minimum="0.01" />
+                    </h:inputText>
+                    <h:message for="interes" style="color:red" />
+                </td>
+            </tr>
+            <tr>
+                <td>Plazo (días):</td>
+                <td>
+                    <h:inputText id="plazo" value="#{cdt.plazo}" required="true"
+                                 requiredMessage="Debe ingresar un plazo."
+                                 validatorMessage="El plazo mínimo permitido es de 30 días.">
+                        <f:validateDoubleRange minimum="30" />
+                    </h:inputText>
+                    <h:message for="plazo" style="color:red" />
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" style="text-align:center;">
+                    <h:commandButton value="Calcular Ganancia" action="#{cdt.calcular}">
+                        <f:ajax execute="@form" render="@form" />
+                    </h:commandButton>
+                </td>
+            </tr>
+
+            <!-- Mostrar resultados solo si se calculó -->
+            <h:panelGroup rendered="#{cdt.ganancia != null}">
+                <tr>
+                    <th colspan="2">Resultados del titular</th>
+                </tr>
+                <tr>
+                    <td>Nombre completo:</td>
+                    <td>#{cdt.nombreCompleto}</td>
+                </tr>
+                <tr>
+                    <td>Teléfono:</td>
+                    <td>#{cdt.telefonoTitular}</td>
+                </tr>
+                <tr>
+                    <td>Correo:</td>
+                    <td>#{cdt.correoTitular}</td>
+                </tr>
+                <tr>
+                    <td>Ganancia:</td>
+                    <td><h:outputText value="#{cdt.ganancia}">
+                        <f:convertNumber type="currency" currencySymbol="$" maxFractionDigits="2" groupingUsed="true" />
+                    </h:outputText></td>
+                </tr>
+                <tr>
+                    <td>Impuesto (4%):</td>
+                    <td><h:outputText value="#{cdt.impuesto}">
+                        <f:convertNumber type="currency" currencySymbol="$" maxFractionDigits="2" groupingUsed="true" />
+                    </h:outputText></td>
+                </tr>
+                <tr>
+                    <td>Ganancia neta:</td>
+                    <td><h:outputText value="#{cdt.ganancia - cdt.impuesto}">
+                        <f:convertNumber type="currency" currencySymbol="$" maxFractionDigits="2" groupingUsed="true" />
+                    </h:outputText></td>
+                </tr>
+                <tr>
+                    <td>Valor final al vencimiento:</td>
+                    <td><h:outputText value="#{cdt.valorFuturo - cdt.impuesto}">
+                        <f:convertNumber type="currency" currencySymbol="$" maxFractionDigits="2" groupingUsed="true" />
+                    </h:outputText></td>
+                </tr>
+            </h:panelGroup>
+        </table>
+    </h:form>
+
+    <footer>
+    <a href="index.xhtml">Inicio</a>
+        <br/><br/><br/><br/>
+        <h4>Cristian Castro Tapiero - ccastrot@udistrital.edu.co - 20222578114 - Programación avanzada</h4>
+    </footer>
+</h:body>
+</html>
+

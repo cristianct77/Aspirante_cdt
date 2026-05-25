@@ -1,0 +1,227 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="7xMBKGsQnwitCjHHVPqF">
+    <mxGraphModel dx="2243" dy="1037" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pRtTZFafPhQgFizim-wT-74" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" value="Persona &lt;&lt;Model&gt;&gt;" vertex="1">
+          <mxGeometry height="554" width="270" x="460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-75" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-id_p: Long" vertex="1">
+          <mxGeometry height="26" width="270" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-76" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-nombres: String" vertex="1">
+          <mxGeometry height="26" width="270" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-77" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-apellidos: String" vertex="1">
+          <mxGeometry height="26" width="270" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-78" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-telefono: String" vertex="1">
+          <mxGeometry height="26" width="270" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-79" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-correo: String" vertex="1">
+          <mxGeometry height="26" width="270" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-80" parent="pRtTZFafPhQgFizim-wT-74" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="270" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-81" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+Persona()" vertex="1">
+          <mxGeometry height="26" width="270" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-82" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+Persona(Long, String, String, String, String)" vertex="1">
+          <mxGeometry height="26" width="270" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-83" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getId_p(): Long" vertex="1">
+          <mxGeometry height="26" width="270" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-84" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setId_p(Long): void" vertex="1">
+          <mxGeometry height="26" width="270" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-85" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getNombres(): String" vertex="1">
+          <mxGeometry height="26" width="270" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-86" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setNombres(String): void" vertex="1">
+          <mxGeometry height="26" width="270" y="294" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-87" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getApellidos(): String" vertex="1">
+          <mxGeometry height="26" width="270" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-88" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setApellidos(String): void" vertex="1">
+          <mxGeometry height="26" width="270" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-89" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getTelefono(): String" vertex="1">
+          <mxGeometry height="26" width="270" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-90" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setTelefono(String): void" vertex="1">
+          <mxGeometry height="26" width="270" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-91" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getCorreo(): String" vertex="1">
+          <mxGeometry height="26" width="270" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-92" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setCorreo(String): void" vertex="1">
+          <mxGeometry height="26" width="270" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-93" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+hashCode(): int" vertex="1">
+          <mxGeometry height="26" width="270" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-94" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+equals(Object): boolean" vertex="1">
+          <mxGeometry height="26" width="270" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-95" parent="pRtTZFafPhQgFizim-wT-74" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+toString(): String" vertex="1">
+          <mxGeometry height="26" width="270" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-96" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" value="CDTBean &lt;&lt;Controller&gt;&gt;" vertex="1">
+          <mxGeometry height="840" width="190" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-97" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-inversion: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-98" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-interes: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-99" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-plazo: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-100" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-ganancia: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-101" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-gananciaNeta: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-102" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-valorFuturo: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-103" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-impuesto: Double" vertex="1">
+          <mxGeometry height="26" width="190" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-104" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-titular: Persona" vertex="1">
+          <mxGeometry height="26" width="190" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-105" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-personas: List&lt;Persona&gt;" vertex="1">
+          <mxGeometry height="26" width="190" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-106" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-nombreCompleto: String" vertex="1">
+          <mxGeometry height="26" width="190" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-107" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-telefonoTitular: String" vertex="1">
+          <mxGeometry height="26" width="190" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-108" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-correoTitular: String" vertex="1">
+          <mxGeometry height="26" width="190" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-109" parent="pRtTZFafPhQgFizim-wT-96" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="190" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-110" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+CDTBean()" vertex="1">
+          <mxGeometry height="26" width="190" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-111" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+calcular(): void" vertex="1">
+          <mxGeometry height="26" width="190" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-112" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+agregarPersona(): void" vertex="1">
+          <mxGeometry height="26" width="190" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-113" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getInversion(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-114" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setInversion(Double): void" vertex="1">
+          <mxGeometry height="26" width="190" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-115" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getInteres(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-116" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setInteres(Double): void" vertex="1">
+          <mxGeometry height="26" width="190" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-117" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getPlazo(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-118" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setPlazo(Double): void" vertex="1">
+          <mxGeometry height="26" width="190" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-119" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getGanancia(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-120" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getGananciaNeta(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-121" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getValorFuturo(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-122" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getImpuesto(): Double" vertex="1">
+          <mxGeometry height="26" width="190" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-123" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getTitular(): Persona" vertex="1">
+          <mxGeometry height="26" width="190" y="684" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-124" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setTitular(Persona): void" vertex="1">
+          <mxGeometry height="26" width="190" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-125" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getPersonas(): List&lt;Persona&gt;" vertex="1">
+          <mxGeometry height="26" width="190" y="736" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-126" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getNombreCompleto(): String" vertex="1">
+          <mxGeometry height="26" width="190" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-127" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getTelefonoTitular(): String" vertex="1">
+          <mxGeometry height="26" width="190" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-128" parent="pRtTZFafPhQgFizim-wT-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getCorreoTitular(): String" vertex="1">
+          <mxGeometry height="26" width="190" y="814" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-129" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" value="cdt.xhtml &lt;&lt;Vista&gt;&gt;" vertex="1">
+          <mxGeometry height="164" width="310" x="790" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-130" parent="pRtTZFafPhQgFizim-wT-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-Formulario JSF con campos de Persona y CDTBean" vertex="1">
+          <mxGeometry height="26" width="310" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-131" parent="pRtTZFafPhQgFizim-wT-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-Botón &quot;Calcular Ganancia&quot;" vertex="1">
+          <mxGeometry height="26" width="310" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-132" parent="pRtTZFafPhQgFizim-wT-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-Tabla de resultados" vertex="1">
+          <mxGeometry height="26" width="310" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-133" parent="pRtTZFafPhQgFizim-wT-129" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-134" parent="pRtTZFafPhQgFizim-wT-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+Renderiza datos con EL #{cdt...}" vertex="1">
+          <mxGeometry height="26" width="310" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-135" parent="pRtTZFafPhQgFizim-wT-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+Muestra validaciones y resultados" vertex="1">
+          <mxGeometry height="26" width="310" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-146" edge="1" parent="1" source="pRtTZFafPhQgFizim-wT-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="pRtTZFafPhQgFizim-wT-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-136" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" value="" vertex="1">
+          <mxGeometry height="52" width="170" x="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-137" parent="pRtTZFafPhQgFizim-wT-136" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="CDTBean --&gt; Persona" vertex="1">
+          <mxGeometry height="26" width="170" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-139" edge="1" parent="1" source="pRtTZFafPhQgFizim-wT-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="pRtTZFafPhQgFizim-wT-137" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-152" edge="1" parent="1" source="pRtTZFafPhQgFizim-wT-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="pRtTZFafPhQgFizim-wT-135" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="935" y="220" />
+              <mxPoint x="935" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-142" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" value="cdt.xhtml --&gt; CDTBean" vertex="1">
+          <mxGeometry height="86" width="170" x="840" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="pRtTZFafPhQgFizim-wT-153" edge="1" parent="1" source="pRtTZFafPhQgFizim-wT-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pRtTZFafPhQgFizim-wT-142">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="321" />
+            </Array>
+            <mxPoint x="830" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

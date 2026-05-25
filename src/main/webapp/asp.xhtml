@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+<h:head>
+    <title>Aspirante UD</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <h:outputStylesheet name="css/styles.css" />
+</h:head>
+
+<h:body>
+    <h:form id="aspiranteForm">
+        <h2>Datos del Aspirante</h2>
+
+
+        <h:outputLabel for="id_p" value="No. Identificación:" />
+        <h:inputText id="id_p" value="#{asp.dto.id_p}"
+                     required="true"
+                     requiredMessage="Ingrese número de identificación"
+                     validatorMessage="Ingrese número válido">
+            <f:convertNumber integerOnly="true" />
+            <f:validateLongRange minimum="1" />
+        </h:inputText>
+        <h:message for="id_p" style="color:red" />
+        <br/><br/>
+
+ 
+        <h:outputLabel for="nombres" value="Nombres:" />
+        <h:inputText id="nombres" value="#{asp.dto.nombres}"
+                     required="true"
+                     requiredMessage="El campo Nombres es obligatorio."
+                     validatorMessage="Los Nombres deben contener solo letras.">
+            <f:validateRegex pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ\\s]+" />
+        </h:inputText>
+        <h:message for="nombres" style="color:red" />
+        <br/><br/>
+
+  
+        <h:outputLabel for="apellidos" value="Apellidos:" />
+        <h:inputText id="apellidos" value="#{asp.dto.apellidos}"
+                     required="true"
+                     requiredMessage="El campo Apellidos es obligatorio."
+                     validatorMessage="Los Apellidos deben contener solo letras.">
+            <f:validateRegex pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+" />
+
+        </h:inputText>
+        <h:message for="apellidos" style="color:red" />
+        <br/><br/>
+
+        <!-- TELÉFONO -->
+        <h:outputLabel for="telefono" value="Teléfono:" />
+        <h:inputText id="telefono" value="#{asp.dto.telefono}"
+                     required="true"
+                     requiredMessage="El campo Teléfono es obligatorio."
+                     validatorMessage="El Teléfono debe contener exactamente 10 dígitos.">
+            <f:validateRegex pattern="[0-9]{10}" />
+        </h:inputText>
+        <h:message for="telefono" style="color:red" />
+        <br/><br/>
+
+        <!-- CORREO -->
+        <h:outputLabel for="correo" value="Correo:" />
+        <h:inputText id="correo" value="#{asp.dto.correo}"
+                     required="true"
+                     requiredMessage="El campo Correo es obligatorio." />
+        <h:message for="correo" style="color:red" />
+        <br/><br/>
+
+        <!-- PROGRAMA ACADÉMICO -->
+        <h:outputLabel for="prog" value="Programa Académico:" />
+        <h:selectOneMenu id="prog"
+                         value="#{asp.dto.programaAcademico}"
+                         required="true"
+                         requiredMessage="Seleccione un programa">
+            <f:selectItem itemLabel="Seleccione..." itemValue="" />
+            <f:selectItems value="#{asp.programas}" var="p"
+                           itemLabel="#{p}" itemValue="#{p}" />
+        </h:selectOneMenu>
+        <h:message for="prog" style="color:red" />
+        <br/><br/>
+
+        <!-- BOTÓN REGISTRAR -->
+        <h:commandButton value="Registrar" action="#{asp.registrar}" />
+        <br/><br/>
+
+        <!-- MENSAJES GLOBALES -->
+        <h:messages style="color:red; font-weight:bold;" layout="list" />
+        <br/><br/>
+
+        <!-- TABLA DE ASPIRANTES REGISTRADOS -->
+        <h:panelGroup rendered="#{not empty asp.listaAs}">
+            <h3>Aspirantes registrados</h3>
+            <h:dataTable value="#{asp.listaAs}" var="aspirante" varStatus="status" border="1" style="width:80%">
+                <!-- Número de registro -->
+                <h:column>
+                    <f:facet name="header">N°</f:facet>
+                    <h:outputText value="#{aspirante.idRegistro}" />
+                </h:column>
+
+                <!-- Número de identificación -->
+                <h:column>
+                    <f:facet name="header">Identificación</f:facet>
+                    <h:outputText value="#{aspirante.id_p}" />
+                </h:column>
+
+                <!-- Fecha Registro -->
+                <h:column>
+                    <f:facet name="header">Fecha Registro</f:facet>
+                    <h:outputText value="#{aspirante.fecha_reg}" />
+                </h:column>
+
+                <!-- Nombres -->
+                <h:column>
+                    <f:facet name="header">Nombres</f:facet>
+                    <h:outputText value="#{aspirante.nombres}" />
+                </h:column>
+
+                <!-- Apellidos -->
+                <h:column>
+                    <f:facet name="header">Apellidos</f:facet>
+                    <h:outputText value="#{aspirante.apellidos}" />
+                </h:column>
+
+                <!-- Teléfono -->
+                <h:column>
+                    <f:facet name="header">Teléfono</f:facet>
+                    <h:outputText value="#{aspirante.telefono}" />
+                </h:column>
+
+                <!-- Correo -->
+                <h:column>
+                    <f:facet name="header">Correo</f:facet>
+                    <h:outputText value="#{aspirante.correo}" />
+                </h:column>
+
+                <!-- Programa -->
+                <h:column>
+                    <f:facet name="header">Programa</f:facet>
+                    <h:outputText value="#{aspirante.programaAcademico}" />
+                </h:column>
+            </h:dataTable>
+        </h:panelGroup>
+    </h:form>
+
+    <footer>
+        <a href="index.xhtml">Inicio</a>
+        <br/><br/><br/><br/>
+        <h4>Cristian Castro Tapiero - ccastrot@udistrital.edu.co - 20222578114 - Programación avanzada</h4>
+    </footer>
+</h:body>
+</html>
